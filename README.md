@@ -20,3 +20,9 @@ README je obiskovalčev prvi zemljevid projekta. Opisni commiti pokažejo, kaj s
 ![Markdown](https://img.shields.io/badge/Markdown-urejeno_besedilo-2D5168?style=flat)
 
 Značke opisujejo datoteke v zbirki. Niso ocena znanja.
+
+## 🔗 Poglej izdelke
+
+[Zbirka RPS](https://github.com/karolinatj/rps-zbirka) · [Osebna stran](https://karolinatj.github.io/) · [Vsa gradiva](https://karolinatj.github.io/rps/)
+
+*15. december 2026*
